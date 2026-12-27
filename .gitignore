@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/*.sqlite3*
+uploads/case1/*
+!uploads/case1/.gitkeep
+uploads/case2/*
+!uploads/case2/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Archives and generated files
+*.zip
+*.log
+
+# IDE files
+.vscode/

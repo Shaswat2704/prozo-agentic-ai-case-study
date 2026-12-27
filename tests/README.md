@@ -1,0 +1,1 @@
+Run `pytest -q` from the project root. Unit tests use synthetic, non-Prozo data to validate normalization and matching rules. They do not establish extraction accuracy on real warehouse photos or statutory ECR layouts.
